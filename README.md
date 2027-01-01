@@ -1,4 +1,4 @@
-# Update Management
+# Azure Update Manager Kit
 
 Shannon Eldridge-Kuehn
 <br>December 2026
@@ -58,8 +58,8 @@ Want one schedule for everything, or schedules deployed as code? See [azure-upda
 You need PowerShell 7.2 or later, plus Reader on the subscriptions you want to report on. Sections that need more access say so.
 
 ```powershell
-git clone https://github.com/sbkuehn/UpdateManagement.git
-cd UpdateManagement
+git clone https://github.com/sbkuehn/azure-update-manager.git
+cd azure-update-manager
 Install-Module Az.Accounts, Az.ResourceGraph, Az.Resources, Az.Compute, Az.ConnectedMachine, Az.Storage, Az.Automation
 Connect-AzAccount
 ```
